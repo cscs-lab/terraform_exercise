@@ -20,16 +20,7 @@ resource "aws_instance" "ec2_instance" {
   instance_type = "t3.micro"
 
   tags = {
-    Name = "CICD test instance blue"
+    Name = "CICD test instance"
   }
 }
 
-# Create an EC2 instance
-resource "aws_instance" "ec2_instance" {
-  ami           = "ami-0532be01f26a3de55"
-  instance_type = "t3.micro"
-
-  tags = {
-    Name = "CICD test instance green"
-  }
-}
